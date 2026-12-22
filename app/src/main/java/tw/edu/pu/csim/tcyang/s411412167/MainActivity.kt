@@ -152,7 +152,7 @@ fun ExamScreen() {
 
                     Text(
                         text = "上下捲動，點選動物",
-                        fontSize = 14.sp
+                        fontSize = 15.sp
                     )
 
                     Spacer(modifier = Modifier.height(25.dp))
