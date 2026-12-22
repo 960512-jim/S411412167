@@ -43,7 +43,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun ExamScreen() {
 
-    // 記錄目前點選的動物
+
     var selectedAnimal by remember { mutableStateOf("") }
 
     Column(
@@ -53,7 +53,6 @@ fun ExamScreen() {
             .padding(8.dp)
     ) {
 
-        // 上方標題與按鈕
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -99,14 +98,12 @@ fun ExamScreen() {
             )
         }
 
-        // 下方主要畫面
         Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .weight(1f)
         ) {
 
-            // 左側動物圖片區
             Column(
                 modifier = Modifier
                     .weight(1f)
@@ -114,7 +111,6 @@ fun ExamScreen() {
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
 
-                // 提示固定在圖片滑動區域上方
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -137,7 +133,6 @@ fun ExamScreen() {
                     }
                 }
 
-                // 下方圖片可以上下滑動
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -153,7 +148,6 @@ fun ExamScreen() {
 
                     Spacer(modifier = Modifier.height(25.dp))
 
-                    // 羊
                     Image(
                         painter = painterResource(
                             id = R.drawable.sheep
@@ -168,7 +162,6 @@ fun ExamScreen() {
 
                     Spacer(modifier = Modifier.height(30.dp))
 
-                    // 魚
                     Image(
                         painter = painterResource(
                             id = R.drawable.fish
@@ -183,7 +176,6 @@ fun ExamScreen() {
 
                     Spacer(modifier = Modifier.height(30.dp))
 
-                    // 鴿子
                     Image(
                         painter = painterResource(
                             id = R.drawable.dove
@@ -202,7 +194,6 @@ fun ExamScreen() {
 
             Spacer(modifier = Modifier.width(12.dp))
 
-            // 右側塗鴉畫布
             Canvas(
                 modifier = Modifier
                     .weight(3f)
